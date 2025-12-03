@@ -1,6 +1,6 @@
 import sys
 
-WORKING_DAY = "2"
+WORKING_DAY = "3"
 
 def read(file: str, day: int):
     f = open(f"day{day}/{file}", "r")
