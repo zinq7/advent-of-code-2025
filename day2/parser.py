@@ -1,12 +1,9 @@
-import sys
-from challenge import solve_easy
-from challenge_hard import solve_hard
+from day2.challenge import solve_easy
+from day2.challenge_hard import solve_hard
 
-def run(file: str):
+def solve(lines: list[str]):
     sets = []
-
-    f = open(file, "r")
-    all = f.readline()
+    all = lines[0]
     pairs = all.split(",")
 
     for p in pairs:
@@ -15,8 +12,3 @@ def run(file: str):
     print(solve_easy(sets))
     print(solve_hard(sets))
 
-if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "solve":
-        run("input.txt")
-    else:
-        run("sample.txt")
